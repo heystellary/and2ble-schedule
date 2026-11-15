@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-11",
+  "updated": "2026-11-15",
   "events": [
     {
       "date": "2026-11-01",
@@ -342,6 +342,16 @@
     },
     {
       "date": "2026-11-15",
+      "t": "11:00",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "MAKESTAR｜11/25 签售报名开始",
+      "sub": "POCAALBUM ver.限定 · 共50名（每成员10名，其中3名特别1:1视频通话）",
+      "url": ""
+    },
+    {
+      "date": "2026-11-15",
       "t": "18:00",
       "zone": "KST",
       "group": "artist",
@@ -399,6 +409,26 @@
       "title": "MAKESTAR",
       "sub": "线下签售",
       "url": "https://weverse.io/and2ble/notice/40497"
+    },
+    {
+      "date": "2026-11-17",
+      "t": "23:59",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "MAKESTAR｜11/25 签售报名截止",
+      "sub": "POCAALBUM ver.限定 · 特别视频通话每人5分钟",
+      "url": ""
+    },
+    {
+      "date": "2026-11-18",
+      "t": "15:00",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "MAKESTAR｜11/25 签售中选公布",
+      "sub": "MAKESTAR 官网15:00起公布 · 共50名",
+      "url": ""
     },
     {
       "date": "2026-11-18",
@@ -489,6 +519,16 @@
       "title": "日本限定专辑活动｜第一轮抽选结果",
       "sub": "预计公布 · 具体时刻未公告",
       "url": "https://and2ble-official.jp/s/n219o/page/news_detail?id=587830"
+    },
+    {
+      "date": "2026-11-25",
+      "t": "20:00",
+      "zone": "KST",
+      "group": "artist",
+      "type": "签售",
+      "title": "MAKESTAR｜线下签售＆特别1:1视频通话",
+      "sub": "POCAALBUM ver.限定 · 每成员10名，共50名；每成员3名特别视频通话中选者，每人5分钟",
+      "url": ""
     },
     {
       "date": "2026-11-29",
