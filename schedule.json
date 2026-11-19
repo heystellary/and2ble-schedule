@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-15",
+  "updated": "2026-11-19",
   "events": [
     {
       "date": "2026-11-01",
@@ -348,7 +348,7 @@
       "type": "签售",
       "title": "MAKESTAR｜11/25 签售报名开始",
       "sub": "POCAALBUM ver.限定 · 共50名（每成员10名，其中3名特别1:1视频通话）",
-      "url": ""
+      "url": "https://weverse.io/and2ble/notice/41017"
     },
     {
       "date": "2026-11-15",
@@ -418,7 +418,17 @@
       "type": "签售",
       "title": "MAKESTAR｜11/25 签售报名截止",
       "sub": "POCAALBUM ver.限定 · 特别视频通话每人5分钟",
-      "url": ""
+      "url": "https://weverse.io/and2ble/notice/41017"
+    },
+    {
+      "date": "2026-11-18",
+      "t": "11:00",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "WITHMUU｜11/27 签售报名开始",
+      "sub": "Observe / Attraction / Archive ver. · 线下50名＋特别1:1视频通话25名",
+      "url": "https://weverse.io/and2ble/notice/41128"
     },
     {
       "date": "2026-11-18",
@@ -428,7 +438,7 @@
       "type": "签售",
       "title": "MAKESTAR｜11/25 签售中选公布",
       "sub": "MAKESTAR 官网15:00起公布 · 共50名",
-      "url": ""
+      "url": "https://weverse.io/and2ble/notice/41017"
     },
     {
       "date": "2026-11-18",
@@ -471,6 +481,16 @@
       "url": "https://www.qoo10.jp/gmkt.inc/Special/Special.aspx?sid=368098"
     },
     {
+      "date": "2026-11-20",
+      "t": "23:59",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "WITHMUU｜11/27 签售报名截止",
+      "sub": "线下签售50名＋特别1:1视频通话25名",
+      "url": "https://weverse.io/and2ble/notice/41128"
+    },
+    {
       "date": "2026-11-21",
       "t": "",
       "zone": "CST",
@@ -511,6 +531,16 @@
       "url": "https://www.qoo10.jp/gmkt.inc/Special/Special.aspx?sid=368098"
     },
     {
+      "date": "2026-11-23",
+      "t": "14:00",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "WITHMUU｜11/27 签售中选公布",
+      "sub": "WITHMUU 官网14:00后公布",
+      "url": "https://weverse.io/and2ble/notice/41128"
+    },
+    {
       "date": "2026-11-24",
       "t": "",
       "zone": "JST",
@@ -528,7 +558,17 @@
       "type": "签售",
       "title": "MAKESTAR｜线下签售＆特别1:1视频通话",
       "sub": "POCAALBUM ver.限定 · 每成员10名，共50名；每成员3名特别视频通话中选者，每人5分钟",
-      "url": ""
+      "url": "https://weverse.io/and2ble/notice/41017"
+    },
+    {
+      "date": "2026-11-27",
+      "t": "20:00",
+      "zone": "KST",
+      "group": "artist",
+      "type": "签售",
+      "title": "WITHMUU｜线下签售＆特别1:1视频通话",
+      "sub": "线下50名＋特别1:1视频通话25名（每成员5名）",
+      "url": "https://weverse.io/and2ble/notice/41128"
     },
     {
       "date": "2026-11-29",
