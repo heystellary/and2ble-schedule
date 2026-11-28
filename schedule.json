@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-11-28",
   "events": [
     {
       "date": "2026-11-01",
@@ -501,6 +501,16 @@
       "url": "https://weverse.io/and2ble/notice/40599"
     },
     {
+      "date": "2026-11-21",
+      "t": "11:00",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "MAKESTAR｜11/28 签售报名开始",
+      "sub": "POCAALBUM ver. · 线下50人＋1:1视频通话50人",
+      "url": "https://weverse.io/and2ble/notice/41231"
+    },
+    {
       "date": "2026-11-22",
       "t": "",
       "zone": "CST",
@@ -541,6 +551,16 @@
       "url": "https://weverse.io/and2ble/notice/41128"
     },
     {
+      "date": "2026-11-23",
+      "t": "23:59",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "MAKESTAR｜11/28 签售报名截止",
+      "sub": "POCAALBUM ver. · 线下签售及视频通话",
+      "url": "https://weverse.io/and2ble/notice/41231"
+    },
+    {
       "date": "2026-11-24",
       "t": "",
       "zone": "JST",
@@ -549,6 +569,26 @@
       "title": "日本限定专辑活动｜第一轮抽选结果",
       "sub": "预计公布 · 具体时刻未公告",
       "url": "https://and2ble-official.jp/s/n219o/page/news_detail?id=587830"
+    },
+    {
+      "date": "2026-11-24",
+      "t": "10:00",
+      "zone": "CST",
+      "group": "fan",
+      "type": "签售",
+      "title": "Counting Stars｜11/29 视频签售报名开始",
+      "sub": "视频通话125名（每成员25名），其中特别通话25名",
+      "url": "https://weverse.io/and2ble/notice/41279"
+    },
+    {
+      "date": "2026-11-24",
+      "t": "15:00",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "MAKESTAR｜11/28 签售中选公布",
+      "sub": "MAKESTAR 活动页面15:00后公布",
+      "url": "https://www.makestar.com/product/22462"
     },
     {
       "date": "2026-11-25",
@@ -561,6 +601,26 @@
       "url": "https://weverse.io/and2ble/notice/41017"
     },
     {
+      "date": "2026-11-26",
+      "t": "22:59",
+      "zone": "CST",
+      "group": "fan",
+      "type": "签售",
+      "title": "Counting Stars｜11/29 视频签售报名截止",
+      "sub": "Observe / Attraction / Archive ver. · 线上视频通话",
+      "url": "https://weverse.io/and2ble/notice/41279"
+    },
+    {
+      "date": "2026-11-27",
+      "t": "17:00",
+      "zone": "CST",
+      "group": "fan",
+      "type": "签售",
+      "title": "Counting Stars｜11/29 视频签售中选公布",
+      "sub": "Counting Stars 官网17:00后公布",
+      "url": "https://weverse.io/and2ble/notice/41279"
+    },
+    {
       "date": "2026-11-27",
       "t": "20:00",
       "zone": "KST",
@@ -571,6 +631,16 @@
       "url": "https://weverse.io/and2ble/notice/41128"
     },
     {
+      "date": "2026-11-28",
+      "t": "14:00",
+      "zone": "KST",
+      "group": "artist",
+      "type": "签售",
+      "title": "MAKESTAR｜线下签售＆1:1视频通话",
+      "sub": "线下50名，视频通话50名（各成员10名，含特别通话每成员3名）；视频通话在线下签售后开始",
+      "url": "https://weverse.io/and2ble/notice/41231"
+    },
+    {
       "date": "2026-11-29",
       "t": "",
       "zone": "JST",
@@ -579,6 +649,16 @@
       "title": "日本限定专辑｜成员单独线上通话会",
       "sub": "WithLIVE Meet&Greet · 具体时间仅通知中选者",
       "url": "https://and2ble-official.jp/s/n219o/page/news_detail?id=587830"
+    },
+    {
+      "date": "2026-11-29",
+      "t": "16:00",
+      "zone": "CST",
+      "group": "artist",
+      "type": "签售",
+      "title": "Counting Stars｜线上视频签售",
+      "sub": "WeChat 视频通话 · 总计125名，每成员25名，含特别通话每成员5名（5分钟）",
+      "url": "https://weverse.io/and2ble/notice/41279"
     },
     {
       "date": "2026-11-29",
@@ -689,6 +769,16 @@
       "title": "日本专辑特典会｜Christmas Day",
       "sub": "东京 EBiS303 · Eye ♡ Contact、送吻会、会员限定语音录制等 · 时间未公布",
       "url": "https://and2ble-official.jp/s/n219o/page/news_detail?id=587830"
+    },
+    {
+      "date": "2026-12-25",
+      "t": "",
+      "zone": "KST",
+      "group": "artist",
+      "type": "演出",
+      "title": "2026 SBS 歌谣大战｜DAY 2",
+      "sub": "AND2BLE 已列入 SBS 官方第二日出演名单 · KINTEX（京畿道高阳）· 具体出场时刻未公布",
+      "url": "https://news.sbs.co.kr/news/endPage.do?gubun=95&newsId=N1008837439&serviceDt="
     }
   ]
 }
