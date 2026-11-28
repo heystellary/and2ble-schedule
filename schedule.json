@@ -622,6 +622,16 @@
     },
     {
       "date": "2026-11-27",
+      "t": "17:00",
+      "zone": "HKT",
+      "group": "fan",
+      "type": "签售",
+      "title": "Fantopia｜澳门签售＆小卡手渡会报名开始",
+      "sub": "2027/01/03 两场独立抽选，须分别在Fantopia活动页面报名",
+      "url": "https://www.sina.cn/media/7869749002"
+    },
+    {
+      "date": "2026-11-27",
       "t": "20:00",
       "zone": "KST",
       "group": "artist",
@@ -679,6 +689,26 @@
       "title": "日本限定专辑活动｜第二轮报名截止",
       "sub": "N:DCLO JAPAN会员限定 · 语音录制活动",
       "url": "https://and2ble-official.jp/s/n219o/page/news_detail?id=587830"
+    },
+    {
+      "date": "2026-11-29",
+      "t": "23:59",
+      "zone": "HKT",
+      "group": "fan",
+      "type": "签售",
+      "title": "Fantopia｜澳门签售＆小卡手渡会报名截止",
+      "sub": "2027/01/03 澳门 · 两场独立报名",
+      "url": "https://www.sina.cn/media/7869749002"
+    },
+    {
+      "date": "2026-12-01",
+      "t": "17:00",
+      "zone": "HKT",
+      "group": "fan",
+      "type": "签售",
+      "title": "Fantopia｜澳门小卡手渡会中选公布",
+      "sub": "在Fantopia活动详情页及官方社交账号公布",
+      "url": "https://www.sina.cn/news/detail/5369904645540867.html"
     },
     {
       "date": "2026-12-04",
@@ -779,6 +809,26 @@
       "title": "2026 SBS 歌谣大战｜DAY 2",
       "sub": "AND2BLE 已列入 SBS 官方第二日出演名单 · KINTEX（京畿道高阳）· 具体出场时刻未公布",
       "url": "https://news.sbs.co.kr/news/endPage.do?gubun=95&newsId=N1008837439&serviceDt="
+    },
+    {
+      "date": "2027-01-03",
+      "t": "",
+      "zone": "HKT",
+      "group": "artist",
+      "type": "签售",
+      "title": "Fantopia｜澳门线下签售会",
+      "sub": "《Sequence 02: Attraction》发行纪念 · 与小卡手渡会分开抽选；具体开始时间和地点待公布",
+      "url": "https://www.sina.cn/media/7869749002"
+    },
+    {
+      "date": "2027-01-03",
+      "t": "",
+      "zone": "HKT",
+      "group": "artist",
+      "type": "签售",
+      "title": "Fantopia｜澳门1:1小卡手渡会",
+      "sub": "每成员20名，共100名 · 与签售分别抽选；具体开始时间和地点待公布",
+      "url": "https://www.sina.cn/news/detail/5369904645540867.html"
     }
   ]
 }
