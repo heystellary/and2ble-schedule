@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-04",
   "events": [
     {
       "date": "2026-11-01",
@@ -702,6 +702,16 @@
     },
     {
       "date": "2026-12-01",
+      "t": "14:00",
+      "zone": "CST",
+      "group": "fan",
+      "type": "签售",
+      "title": "MAKESTAR｜深圳签售＆视频通话报名开始",
+      "sub": "两场可分别报名",
+      "url": "https://www.makestar.com/product/22768"
+    },
+    {
+      "date": "2026-12-01",
       "t": "17:00",
       "zone": "HKT",
       "group": "fan",
@@ -731,6 +741,16 @@
       "url": "https://weverse.io/and2ble/notice/40455"
     },
     {
+      "date": "2026-12-04",
+      "t": "23:59",
+      "zone": "CST",
+      "group": "fan",
+      "type": "签售",
+      "title": "MAKESTAR｜深圳签售＆视频通话报名截止",
+      "sub": "北京时间",
+      "url": "https://www.makestar.com/product/22768"
+    },
+    {
       "date": "2026-12-05",
       "t": "17:00",
       "zone": "KST",
@@ -749,6 +769,16 @@
       "title": "2026 AND2BLE FAN-CON · W!nter inside",
       "sub": "Seoul · Korea University Hwajeong Gymnasium",
       "url": "https://weverse.io/and2ble/notice/40455"
+    },
+    {
+      "date": "2026-12-07",
+      "t": "17:00",
+      "zone": "CST",
+      "group": "fan",
+      "type": "签售",
+      "title": "MAKESTAR｜深圳活动中选公布",
+      "sub": "官网及微店公布",
+      "url": "https://www.makestar.com/product/22768"
     },
     {
       "date": "2026-12-07",
@@ -799,6 +829,26 @@
       "title": "日本专辑特典会｜Christmas Day",
       "sub": "东京 EBiS303 · Eye ♡ Contact、送吻会、会员限定语音录制等 · 时间未公布",
       "url": "https://and2ble-official.jp/s/n219o/page/news_detail?id=587830"
+    },
+    {
+      "date": "2026-12-19",
+      "t": "16:00",
+      "zone": "CST",
+      "group": "artist",
+      "type": "签售",
+      "title": "MAKESTAR｜深圳线下签售",
+      "sub": "签名40名＋观礼160名 · Q&A及HI-BYE",
+      "url": "https://www.makestar.com/product/22768"
+    },
+    {
+      "date": "2026-12-19",
+      "t": "18:00",
+      "zone": "CST",
+      "group": "artist",
+      "type": "签售",
+      "title": "MAKESTAR｜深圳1:1视频通话",
+      "sub": "共50名 · 每成员10名，含特别通话3名 · 微信",
+      "url": "https://www.makestar.com/product/22768"
     },
     {
       "date": "2026-12-25",
