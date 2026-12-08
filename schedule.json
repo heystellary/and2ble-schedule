@@ -992,13 +992,13 @@
     },
     {
       "date": "2027-01-16",
-      "t": "18:00",
-      "zone": "CET",
+      "t": "",
+      "zone": "KST",
       "group": "artist",
       "type": "演出",
-      "title": "2027 D Awards｜巴黎 DAY 2",
-      "sub": "法国巴黎当地18:00（暂定），北京时间1月17日01:00；场馆官网确认AND2BLE出演",
-      "url": "https://www.plenitudearena.com/evenement/d-awards-paris-2027/"
+      "title": "2027 D Awards｜韩国仁川",
+      "sub": "仁川南洞体育馆 · 12月8日主办方宣布取消巴黎场并迁至韩国；AND2BLE确认出演，开始时间待公布",
+      "url": "https://plustar.donga.com/celeb/view.php?f=news%2Farticle%2Fall%2F20261208%2F135156620%2F1&idx=135156620&m=sports"
     }
   ]
 }
