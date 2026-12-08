@@ -721,6 +721,16 @@
       "url": "https://www.sina.cn/news/detail/5369904645540867.html"
     },
     {
+      "date": "2026-12-01",
+      "t": "17:00",
+      "zone": "CST",
+      "group": "fan",
+      "type": "签售",
+      "title": "Fantopia｜澳门线下签售中选公布",
+      "sub": "计划17:00公布；官方微博19:35发布名单，签名50名＋观礼150名",
+      "url": "https://www.sina.cn/news/detail/5371399564695018.html"
+    },
+    {
       "date": "2026-12-04",
       "t": "",
       "zone": "JST",
@@ -947,8 +957,8 @@
       "group": "artist",
       "type": "签售",
       "title": "Fantopia｜澳门线下签售会",
-      "sub": "《Sequence 02: Attraction》发行纪念 · 与小卡手渡会分开抽选；具体开始时间和地点待公布",
-      "url": "https://www.sina.cn/media/7869749002"
+      "sub": "签名50名＋观礼150名 · Q&A、合照、Hi-Bye · 时间地点以中选邮件为准",
+      "url": "https://www.sina.cn/news/detail/5371399564695018.html"
     },
     {
       "date": "2027-01-03",
@@ -959,6 +969,36 @@
       "title": "Fantopia｜澳门1:1小卡手渡会",
       "sub": "每成员20名，共100名 · 与签售分别抽选；具体开始时间和地点待公布",
       "url": "https://www.sina.cn/news/detail/5369904645540867.html"
+    },
+    {
+      "date": "2027-01-10",
+      "t": "17:00",
+      "zone": "CST",
+      "group": "artist",
+      "type": "演出",
+      "title": "第41届金唱片颁奖礼｜DAY 2 红毯",
+      "sub": "越南河内 · ABEMA公布红毯时间；成员具体亮相时间未公布",
+      "url": "https://prtimes.jp/main/html/rd/p/000004390.000064643.html"
+    },
+    {
+      "date": "2027-01-10",
+      "t": "19:00",
+      "zone": "CST",
+      "group": "artist",
+      "type": "演出",
+      "title": "第41届金唱片颁奖礼｜DAY 2",
+      "sub": "越南河内 · AND2BLE确认出演 · 当地18:00／韩国20:00",
+      "url": "https://www.goldendisc.co.kr/en/about"
+    },
+    {
+      "date": "2027-01-16",
+      "t": "18:00",
+      "zone": "CET",
+      "group": "artist",
+      "type": "演出",
+      "title": "2027 D Awards｜巴黎 DAY 2",
+      "sub": "法国巴黎当地18:00（暂定），北京时间1月17日01:00；场馆官网确认AND2BLE出演",
+      "url": "https://www.plenitudearena.com/evenement/d-awards-paris-2027/"
     }
   ]
 }
