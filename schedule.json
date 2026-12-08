@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "events": [
     {
       "date": "2026-11-01",
@@ -752,6 +752,16 @@
     },
     {
       "date": "2026-12-05",
+      "t": "11:00",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "WITHMUU｜12/21 视频签售报名开始",
+      "sub": "Observe / Attraction / Archive ver.",
+      "url": "https://weverse.io/and2ble/notice/41599"
+    },
+    {
+      "date": "2026-12-05",
       "t": "17:00",
       "zone": "KST",
       "group": "artist",
@@ -789,6 +799,56 @@
       "title": "Yokohama FAN-CON · 一般售票开始",
       "sub": "",
       "url": "https://www.qoo10.jp/gmkt.inc/Special/Special.aspx?sid=368098"
+    },
+    {
+      "date": "2026-12-07",
+      "t": "23:59",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "WITHMUU｜12/21 视频签售报名截止",
+      "sub": "视频通话50名",
+      "url": "https://weverse.io/and2ble/notice/41599"
+    },
+    {
+      "date": "2026-12-08",
+      "t": "11:00",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "MAKESTAR｜12/22 圣诞签售报名开始",
+      "sub": "POCAALBUM限定",
+      "url": "https://www.makestar.com/product/22981"
+    },
+    {
+      "date": "2026-12-08",
+      "t": "14:00",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "WITHMUU｜12/21 视频签售中选公布",
+      "sub": "14:00后公布",
+      "url": "https://weverse.io/and2ble/notice/41599"
+    },
+    {
+      "date": "2026-12-10",
+      "t": "23:59",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "MAKESTAR｜12/22 圣诞签售报名截止",
+      "sub": "线下50名＋视频通话50名",
+      "url": "https://www.makestar.com/product/22981"
+    },
+    {
+      "date": "2026-12-11",
+      "t": "15:00",
+      "zone": "KST",
+      "group": "fan",
+      "type": "签售",
+      "title": "MAKESTAR｜12/22 圣诞签售中选公布",
+      "sub": "15:00后公布",
+      "url": "https://www.makestar.com/product/22981"
     },
     {
       "date": "2026-12-11",
@@ -849,6 +909,26 @@
       "title": "MAKESTAR｜深圳1:1视频通话",
       "sub": "共50名 · 每成员10名，含特别通话3名 · 微信",
       "url": "https://www.makestar.com/product/22768"
+    },
+    {
+      "date": "2026-12-21",
+      "t": "20:00",
+      "zone": "KST",
+      "group": "artist",
+      "type": "签售",
+      "title": "WITHMUU｜1:1视频签售",
+      "sub": "共50名，每成员10名，含特别通话3名、每人5分钟",
+      "url": "https://weverse.io/and2ble/notice/41599"
+    },
+    {
+      "date": "2026-12-22",
+      "t": "20:00",
+      "zone": "KST",
+      "group": "artist",
+      "type": "签售",
+      "title": "MAKESTAR｜圣诞主题线下签售＆1:1视频通话",
+      "sub": "线下50名＋视频通话50名；视频通话在线下签售结束后开始，特别通话每成员3名、每人5分钟",
+      "url": "https://www.makestar.com/product/22981"
     },
     {
       "date": "2026-12-25",
